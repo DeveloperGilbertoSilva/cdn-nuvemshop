@@ -1,4 +1,5 @@
-var html_nome_numero = "<div style='display:none;' class='div_propertie_camisa'> <div class='form-group'> <label class='form-label'>Nome na camisa</label> <input type='text' name='properties[Nome na camisa]' class='form-control nome-camisa'> </div><div class='form-group'> <label class='form-label'>Número na camisa</label> <input type='number' name='properties[Número na camisa]' class='form-control numero-camisa'> </div></div>";
+setTimeout(function(){
+    var html_nome_numero = "<div style='display:none;' class='div_propertie_camisa'> <div class='form-group'> <label class='form-label'>Nome na camisa</label> <input type='text' name='properties[Nome na camisa]' class='form-control nome-camisa'> </div><div class='form-group'> <label class='form-label'>Número na camisa</label> <input type='number' name='properties[Número na camisa]' class='form-control numero-camisa'> </div></div>";
 
 //$(html_nome_numero).insertAfter("#product_form > .js-product-variants");
 //$(html_nome_numero).insertAfter('form.js-product-form > .js-product-variants');
@@ -69,3 +70,5 @@ for (var i = 0; i < possiveis_valores.length; i++) {
         });
     }
 }
+
+}, 1000);
